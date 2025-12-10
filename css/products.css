@@ -1,0 +1,219 @@
+.products-page {
+    padding: 2rem 0;
+}
+
+.drone-types {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 3rem;
+}
+
+.type-filter {
+    padding: 0.75rem 1.5rem;
+    background-color: #fff;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    color: #333;
+}
+
+.type-filter:hover {
+    border-color: #4a9eff;
+    color: #4a9eff;
+}
+
+.type-filter.active {
+    background-color: #4a9eff;
+    border-color: #4a9eff;
+    color: #fff;
+}
+
+.top-drones {
+    margin-bottom: 4rem;
+}
+
+.drones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.drone-card {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.drone-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.drone-card-image {
+    width: 100%;
+    height: 200px;
+    background-color: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    overflow: hidden;
+}
+
+.drone-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.drone-card-content {
+    padding: 1.5rem;
+}
+
+.drone-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #1a1a1a;
+}
+
+.drone-card-type {
+    color: #4a9eff;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.drone-card-description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.drone-card-button {
+    width: 100%;
+    text-align: center;
+}
+
+.all-drones {
+    margin-top: 3rem;
+}
+
+.drones-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.drone-list-item {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.drone-list-item-image {
+    flex-shrink: 0;
+    width: 100px;
+    height: 100px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.drone-list-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.drone-list-item-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.drone-list-item:hover {
+    border-color: #4a9eff;
+    box-shadow: 0 3px 10px rgba(74, 158, 255, 0.2);
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #666;
+    padding: 1.5rem;
+    background-color: #fff;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.drone-list-item-content h4 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: #1a1a1a;
+}
+
+.drone-list-item-type {
+    color: #4a9eff;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.drone-list-item-description {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+@media screen and (max-width: 768px) {
+    .drones-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .drone-types {
+        gap: 0.5rem;
+    }
+
+    .type-filter {
+        padding: 0.6rem 1.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .drones-grid,
+    .drones-list {
+        grid-template-columns: 1fr;
+    }
+
+    .drone-types {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .type-filter {
+        width: 100%;
+        text-align: center;
+    }
+
+    .drone-card-image {
+        height: 150px;
+    }
+}
+
